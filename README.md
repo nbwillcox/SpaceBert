@@ -28,19 +28,24 @@ Plug in a gamepad and it just works: push the left stick diagonally to hop, or u
 ## Gameplay
 
 - **Hop every cube** until the whole pyramid has changed colour. The sample cubes in the top-left show the colour sequence for the round. A hop off the edge is a fall (unless a disc is waiting there).
-- **Levels cycle through four rules:** one hop to the target colour, two hops through an in-between colour, *hop on, hop off* (landing on a finished cube turns it back), and a three-colour cycle that never settles until you stop on the right one. Every level has four rounds and a new colour scheme.
+- **One cleared pyramid finishes a level**, and the next level brings a new colour scheme and the next rule.
+- **Levels cycle through four rules:** one hop to the target colour, two hops through an in-between colour, *hop on, hop off* (landing on a finished cube turns it back), and a three-colour cycle that never settles until you stop on the right one.
 - **Enemies:**
   - **Red spiky balls** tumble down the pyramid: touching one costs a life.
   - **Purple eggs** drop in too; at the bottom they hatch into **the space snake**, which hunts you hop by hop.
   - **Green balls** freeze every enemy for a few seconds when you catch them (100 points).
   - **Slick and Sam** (the shades-wearing gremlins) undo your work, flipping cubes back a step; catch them for 300 points.
   - **Ugg and Wrongway** climb the outside edges and pounce sideways onto edge cubes.
-- **Flying discs** wait on the sides of the pyramid. Hop onto one and it carries you to the top: any snake chasing you follows you off the edge for 500 points. Discs you have not used when a round ends are worth 50 each.
-- **Scoring:** 25 points for every cube that moves toward its goal, a round bonus that grows each level, an extra life at 10,000 points and every 20,000 after that. You start with 3 lives. Your top 10 scores are kept in your browser.
+- **Flying discs** wait on the sides of the pyramid. Hop onto one and it carries you to the top: any snake chasing you follows you off the edge for 500 points. Discs you have not used when a level ends are worth 50 each.
+- **Scoring:** 25 points for every cube that moves toward its goal, a level bonus that grows each level, an extra life at 10,000 points and every 20,000 after that. You start with 3 lives. Your top 10 scores are kept in your browser.
+
+### Super easy mode
+
+Pick **Super Easy** on the title screen. You have infinite lives, you cannot hop off the edge (discs still work), finished cubes stay finished, and enemies are slow and few: no Slick, Sam, Ugg or Wrongway. Difficulty does not ramp up, and scores are not saved.
 
 ## Debug / URL flags
 
-`?stage=N` start at stage N (4 rounds per level), `?lives=N`, `?god=1` (enemies cannot hurt you), `?bot=1` (autopilot plays), `?touch=1` (force the touch controls on a desktop).
+`?stage=N` start at level N, `?lives=N`, `?god=1` (enemies cannot hurt you), `?bot=1` (autopilot plays), `?touch=1` (force the touch controls on a desktop).
 
 ## Running locally
 
